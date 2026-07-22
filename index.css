@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import url('https://fonts.cdnfonts.com/css/anime-ace');
+@import url('https://fonts.cdnfonts.com/css/wild-words');
+@import url('https://fonts.cdnfonts.com/css/cc-meanwhile');
+@import url('https://fonts.cdnfonts.com/css/komika-axis');
+@import url('https://fonts.cdnfonts.com/css/manga-temple');
+@import url('https://fonts.cdnfonts.com/css/badaboom-bb');
+@import url('https://fonts.cdnfonts.com/css/blambot-classic');
+@import url('https://fonts.cdnfonts.com/css/action-man');
+@import url('https://fonts.cdnfonts.com/css/digital-strip');
+@import url('https://fonts.cdnfonts.com/css/komika-title');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Manga Builder",
+  "description": "A professional-grade drawing application featuring a minimalist interface, smooth drawing engine, and generative AI capabilities powered by Gemini.",
+  "requestFramePermissions": []
+}
